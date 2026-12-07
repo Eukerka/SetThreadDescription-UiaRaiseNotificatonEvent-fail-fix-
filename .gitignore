@@ -1,0 +1,16 @@
+# build junk
+*.pdb
+*.obj
+*.ilk
+*.user
+.vs/
+bin/
+obj/
+
+# local copies / backups
+*.bak
+*.dll
+!release/**
+
+# don't track root-built exe; release/ is the publish artifact
+/fiximports.exe
